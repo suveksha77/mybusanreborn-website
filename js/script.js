@@ -2,17 +2,17 @@
    Portfolio starter – edit the CONFIG block below first!
    ===================================================== */
 const CONFIG = {
-  name: "Your Name",
-  username: "your-username",            // your GitHub username
-  repo: "your-username.github.io",      // repository name (user site)
+  name: "Suveksha Shrestha",
+  username: "suveksha77",            // your GitHub username
+  repo: "suveksha77.github.io",      // repository name (user site)
   bio: "I am a Web Design Fundamentals student. This site is written in plain HTML, CSS and JavaScript, and it is hosted for free on GitHub Pages.",
   skills: ["HTML5", "CSS3", "Flexbox", "CSS Grid", "JavaScript", "Git & GitHub", "Responsive design"],
   projects: [
-    { title: "Landing page",   type: "HTML/CSS",   text: "A responsive one-page layout built with semantic HTML and CSS Grid.", link: "#" },
-    { title: "Café menu",      type: "HTML/CSS",   text: "A styled menu with Flexbox, custom properties and a print stylesheet.", link: "#" },
-    { title: "To-do list",     type: "JavaScript", text: "Add, complete and delete tasks with DOM manipulation and events.", link: "#" },
+    { title: "Landing page", type: "HTML/CSS", text: "A responsive one-page layout built with semantic HTML and CSS Grid.", link: "#" },
+    { title: "Café menu", type: "HTML/CSS", text: "A styled menu with Flexbox, custom properties and a print stylesheet.", link: "#" },
+    { title: "To-do list", type: "JavaScript", text: "Add, complete and delete tasks with DOM manipulation and events.", link: "#" },
     { title: "Weather widget", type: "JavaScript", text: "Fetches data from a public API and shows the result on the page.", link: "#" },
-    { title: "Team dashboard", type: "Framework",  text: "A small component-based interface built with a JavaScript framework.", link: "#" }
+    { title: "Team dashboard", type: "Framework", text: "A small component-based interface built with a JavaScript framework.", link: "#" }
   ]
 };
 
@@ -98,7 +98,7 @@ applyTheme(currentTheme());
 themeBtn.addEventListener("click", () => {
   const next = currentTheme() === "dark" ? "light" : "dark";
   applyTheme(next);
-  try { localStorage.setItem("theme", next); } catch (e) {}
+  try { localStorage.setItem("theme", next); } catch (e) { }
 });
 
 /* ---------- 5. Mobile menu ---------- */

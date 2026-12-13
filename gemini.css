@@ -1,0 +1,193 @@
+
+/* =====================================
+   BUSAN REBORN GEMINI CHATBOT
+===================================== */
+
+
+/* ===== BASIC SETTINGS ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e4f1f8;
+}
+
+
+/* ===== MAIN CHATBOT CONTAINER ===== */
+
+main {
+    width: 100%;
+    max-width: none;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 18px;
+}
+
+
+/* ===== CHATBOT TITLE ===== */
+
+h1 {
+    color: #18344a;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    margin: 0 0 8px;
+}
+
+
+/* Chatbot description */
+.chat-subtitle {
+    color: #506779;
+
+    font-size: 14px;
+    line-height: 1.5;
+
+    margin: 0 0 15px;
+}
+
+
+/* ===== CHAT MESSAGE AREA ===== */
+
+#chat {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+
+    overflow-y: auto;
+
+    background-color: white;
+
+    border: 1px solid #c6dff1;
+    border-radius: 12px;
+
+    padding: 15px;
+}
+
+
+/* ===== MESSAGE BUBBLES ===== */
+
+.msg {
+    max-width: 85%;
+
+    padding: 10px 14px;
+    margin: 10px 0;
+
+    border-radius: 12px;
+
+    font-size: 14px;
+    line-height: 1.5;
+
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+
+/* Visitor's messages */
+.user {
+    background-color: #009dcd;
+    color: white;
+
+    margin-left: auto;
+}
+
+
+/* Gemini chatbot replies */
+.model {
+    background-color: #eceef1;
+    color: #18344a;
+
+    margin-right: auto;
+}
+
+
+/* Error messages */
+.error {
+    background-color: #fee2e2;
+    color: #991b1b;
+
+    margin-right: auto;
+}
+
+
+/* ===== CHAT INPUT FORM ===== */
+
+form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 100%;
+    margin-top: 12px;
+}
+
+
+/* Message input box */
+input {
+    flex: 1;
+    min-width: 0;
+
+    padding: 12px 14px;
+
+    border: 1px solid #c6dff1;
+    border-radius: 9px;
+
+    background-color: white;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+
+    outline: none;
+}
+
+
+/* Input focus effect */
+input:focus {
+    border-color: #009dcd;
+}
+
+
+/* ===== SEND BUTTON ===== */
+
+button {
+    background-color: #009dcd;
+    color: white;
+
+    padding: 12px 20px;
+
+    border: none;
+    border-radius: 9px;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+
+/* Button hover */
+button:hover {
+    background-color: #007da3;
+}
+
+
+/* Disabled button */
+button:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+

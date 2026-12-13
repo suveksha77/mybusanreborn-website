@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Destinations - Busan Reborn</title>
+
+  <!-- Connect the website design file -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Leaflet Map CSS -->
+  <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+  <!-- Leaflet Map JavaScript -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+</head>
+
+<body class="destination-page">
+
+
+  <!-- ============================= -->
+  <!-- NAVIGATION BAR -->
+  <!-- ============================= -->
+
+  <header class="site-header">
+
+    <div class="shell header-inner">
+
+      <!-- Company Logo and Name -->
+<a class="brand" href="index.html">
+
+    <img src="logo.png"
+         alt=""
+         class="brand-logo">
+
+    <span>BUSAN REBORN</span>
+
+</a>
+
+      <nav class="main-nav">
+
+        <a href="index.html">Home</a>
+
+        <a href="about.html">About</a>
+
+        <a href="destination.html"
+           aria-current="page">
+          Destination
+        </a>
+
+        <a href="gallery.html">Gallery</a>
+
+        <a href="packages.html">Price</a>
+
+        <a href="contact.html">Contact</a>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+
+
+  <!-- ============================= -->
+  <!-- DESTINATION INFORMATION -->
+  <!-- ============================= -->
+
+  <main>
+
+    <section class="destination-details">
+
+      <h2>Discover Our Destinations</h2>
+
+
+      <!-- DESTINATION 1: B-CON GROUND -->
+
+      <article class="destination-info">
+
+        <!-- Destination picture -->
+        <img src="bcon.jpg"
+             alt="B-Con Ground">
+
+        <!-- Destination description -->
+        <div class="destination-text">
+
+          <h3>B-Con Ground</h3>
+
+          <h4>Creative Spaces</h4>
+
+          <p>
+            B-Con Ground is a vibrant multipurpose cultural
+            complex built beneath an overpass using repurposed
+            urban space. It brings together art galleries,
+            exhibitions, cultural events, creative activities,
+            cafés, restaurants and shopping spaces.
+            Its colorful container structures and lively
+            atmosphere make it a great place to explore,
+            have fun and experience Busan's creative side.
+          </p>
+
+          <p>
+            <strong>Specialties:</strong>
+            Colorful container architecture, art exhibitions,
+            cultural events, creative spaces and leisure activities.
+          </p>
+
+        </div>
+
+      </article>
+
+
+
+      <!-- DESTINATION 2: BUSAN HISTORY MUSEUM -->
+
+      <article class="destination-info">
+
+        <!-- Destination picture -->
+        <img src="museum2.jpg"
+             alt="Busan Modern and Contemporary History Museum">
+
+        <!-- Destination description -->
+        <div class="destination-text">
+
+          <h3>Busan Modern and Contemporary History Museum</h3>
+
+          <h4>Living History</h4>
+
+          <p>
+            Housed in the former Bank of Korea Busan headquarters,
+            this museum takes visitors through the important
+            moments that shaped the city.
+            Its exhibitions explore Busan's port opening,
+            colonial period, Korean War, industrial development
+            and social movements.
+            The preserved bank vault and historical displays
+            offer a unique opportunity to understand how Busan's
+            past connects with its present and future.
+          </p>
+
+          <p>
+            <strong>Specialties:</strong>
+            Historical exhibitions, preserved bank vault,
+            architectural heritage and Busan's modern history.
+          </p>
+
+        </div>
+
+      </article>
+
+
+
+      <!-- DESTINATION 3: SUJEONG CULTURAL EMPATHY CENTER -->
+
+      <article class="destination-info">
+
+        <!-- Destination picture -->
+        <img src="s3.jpg"
+             alt="Sujeong Cultural Empathy Center">
+
+        <!-- Destination description -->
+        <div class="destination-text">
+
+          <h3>Sujeong Cultural Empathy Center</h3>
+
+          <h4>Peaceful Retreat</h4>
+
+          <p>
+            Originally known as Jeongnangak House, this historic
+            residence was built in 1943 and is known for its
+            distinctive Japanese-style architecture and
+            beautiful garden.
+            Surrounded by greenery and a calm atmosphere,
+            it offers visitors a chance to step away from
+            the busy city, appreciate its historic charm
+            and enjoy a peaceful moment of relaxation.
+          </p>
+
+          <p>
+            <strong>Specialties:</strong>
+            Historic architecture, beautiful garden,
+            cultural café and peaceful atmosphere.
+          </p>
+
+        </div>
+
+      </article>
+
+    </section>
+
+
+
+    <!-- ============================= -->
+    <!-- ONE DAY TOUR SECTION -->
+    <!-- ============================= -->
+
+    <section class="tour-preview">
+
+      <h1>Experience Busan Reborn in One Day</h1>
+
+      <p>
+        Explore history, architecture and local
+        creativity through our hidden Busan tour.
+      </p>
+
+      <a href="packages.html" class="tour-button">
+        View Tour Package →
+      </a>
+
+    </section>
+
+
+
+    <!-- ============================= -->
+    <!-- INTERACTIVE MAP SECTION -->
+    <!-- ============================= -->
+
+    <section class="map-section">
+
+      <h2>Find Our Destinations</h2>
+
+      <p>
+        Explore the locations of our three destinations.
+      </p>
+
+      <!-- Map will appear inside this box -->
+      <div id="map"></div>
+
+    </section>
+
+  </main>
+
+
+
+  <!-- ============================= -->
+  <!-- FOOTER -->
+  <!-- ============================= -->
+
+  <footer class="site-footer">
+
+    <div class="shell footer-inner">
+
+      <p>&copy; 2026 Busan Reborn</p>
+
+    </div>
+
+  </footer>
+
+
+
+  <!-- ============================= -->
+  <!-- LEAFLET INTERACTIVE MAP -->
+  <!-- ============================= -->
+
+  <script>
+
+    // Step 1: Create the map and set its center in Busan
+
+    var map = L.map("map").setView(
+      [35.14, 129.07], 11
+    );
+
+
+    // Step 2: Add the OpenStreetMap map design
+
+    L.tileLayer(
+      "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+      {
+        attribution: "&copy; OpenStreetMap contributors"
+      }
+    ).addTo(map);
+
+
+    // Step 3: Add B-Con Ground location
+
+    var bcon = L.marker(
+      [35.17263, 129.10984]
+    ).addTo(map);
+
+    bcon.bindPopup(
+      "<b>B-Con Ground</b><br>Creative Spaces"
+    );
+
+
+    // Step 4: Add Sujeong Cultural Empathy Center location
+
+    var sujeong = L.marker(
+      [35.125549, 129.042638]
+    ).addTo(map);
+
+    sujeong.bindPopup(
+      "<b>Sujeong Cultural Empathy Center</b><br>Historic Heritage"
+    );
+
+
+    // Step 5: Add Busan History Museum location
+
+    var museum = L.marker(
+      [35.1025078, 129.0321607]
+    ).addTo(map);
+
+    museum.bindPopup(
+      "<b>Busan Modern &amp; Contemporary History Museum</b><br>History and Culture"
+    );
+
+
+    // Step 6: Group all three locations together
+
+    var locations = L.featureGroup([
+      bcon,
+      sujeong,
+      museum
+    ]);
+
+
+    // Step 7: Automatically show all three locations on the map
+
+    map.fitBounds(locations.getBounds(), {
+      padding: [30, 30]
+    });
+
+  </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us - Busan Reborn</title>
+
+    <!-- Main Website CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="contact-page">
+
+    <!-- ===== NAVIGATION BAR ===== -->
+    <header class="site-header">
+
+        <div class="shell header-inner">
+
+            <!-- Company Logo and Name -->
+            <a class="brand" href="index.html">
+
+                <img
+                    src="logo.png"
+                    alt=""
+                    class="brand-logo">
+
+                <span>BUSAN REBORN</span>
+
+            </a>
+
+            <!-- Navigation Menu -->
+            <nav class="main-nav">
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="destination.html">Destination</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="packages.html">Price</a>
+
+                <a href="contact.html" aria-current="page">
+                    Contact
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main>
+
+        <!-- CONTACT PAGE HEADING -->
+        <section class="contact-heading">
+
+            <h1>Start Your Busan Story</h1>
+
+            <p>
+                Every place has a story.
+                Let us help you discover yours.
+            </p>
+
+        </section>
+
+
+        <!-- ===== CONTACT SECTION ===== -->
+        <section class="contact-section">
+
+            <!-- ===== LEFT COLUMN ===== -->
+            <div class="contact-left">
+
+                <!-- CONTACT FORM -->
+                <div class="contact-form">
+
+                    <h2>Send Us a Message</h2>
+
+                    <p>
+                        Have questions about our cultural tour?
+                        Feel free to contact us.
+                    </p>
+
+                    <form id="contactForm">
+
+                        <!-- Name -->
+                        <label for="name">Your Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            required>
+
+
+                        <!-- Email -->
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required>
+
+
+                        <!-- Package Selection -->
+                        <label for="package">Tour Package</label>
+
+                        <select
+                            id="package"
+                            name="package"
+                            required>
+
+                            <option value="">
+                                Select a package
+                            </option>
+
+                            <option value="one-day">
+                                One-Day Busan Reborn Tour
+                            </option>
+
+                            <option value="general">
+                                General Enquiry
+                            </option>
+
+                        </select>
+
+
+                        <!-- Message -->
+                        <label for="message">Your Message</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="Write your message here..."
+                            required></textarea>
+
+
+                        <!-- Submit Button -->
+                        <button type="submit">
+                            Send Enquiry
+                        </button>
+
+
+                        <!-- Form Response -->
+                        <p id="formMessage" role="status"></p>
+
+                    </form>
+
+                </div>
+                <!-- END OF CONTACT FORM -->
+
+
+                <!-- ===== BUSAN POSTCARD ===== -->
+                <div class="postcard-section">
+
+                    <img
+                        src="postcard.png"
+                        alt="Postcard From Busan - Every Corner Has a Story"
+                        class="busan-postcard">
+
+                </div>
+                <!-- END OF POSTCARD -->
+
+            </div>
+            <!-- END OF LEFT COLUMN -->
+
+
+            <!-- ===== RIGHT COLUMN ===== -->
+            <div class="contact-right">
+
+                <!-- COMPANY INFORMATION -->
+                <div class="company-info">
+
+                    <h2>Company Information</h2>
+
+                    <p>
+                        <strong>Company Name:</strong>
+                        BUSAN REBORN
+                    </p>
+
+                    <p>
+                        <strong>Business Type:</strong><br>
+                        Cultural Tourism Agency
+                    </p>
+
+                    <p>
+                        <strong>Office Address:</strong><br>
+                        Busan, Republic of Korea
+                    </p>
+
+                    <p>
+                        <strong>Business Hours:</strong><br>
+                        Monday - Friday: 9:00 AM - 6:00 PM<br>
+                        Saturday - Sunday: Closed
+                    </p>
+
+                    <p>
+                        <strong>Contact Number:</strong><br>
+                        051-1234-5678
+                    </p>
+
+                    <p>
+                        <strong>Email Address:</strong><br>
+                        busanreborn@gmail.com
+                    </p>
+
+                    <p>
+                        <strong>Business Registration Number:</strong><br>
+                        1234-235-7894
+                    </p>
+
+                    <p>
+                        <strong>Location:</strong><br>
+                        Busan, South Korea
+                    </p>
+
+                </div>
+                <!-- END OF COMPANY INFORMATION -->
+
+
+                <!-- ===== GEMINI CHATBOT ===== -->
+                <div class="chatbot-section">
+
+                    <iframe
+                        src="gemini.html"
+                        class="gemini-frame"
+                        title="Your Busan Travel Companion">
+                    </iframe>
+
+                </div>
+                <!-- END OF CHATBOT -->
+
+            </div>
+            <!-- END OF RIGHT COLUMN -->
+
+        </section>
+        <!-- END OF CONTACT SECTION -->
+
+    </main>
+
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+
+        <div class="shell footer-inner">
+
+            <div>
+
+                <h3>BUSAN REBORN</h3>
+
+                <p>Old Places. New Stories.</p>
+
+                <p>Busan, Republic of Korea</p>
+
+                <p>Academic tourism website project</p>
+
+                <p>&copy; 2026 Busan Reborn</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Contact Form JavaScript -->
+    <script src="contact.js"></script>
+
+</body>
+
+</html>

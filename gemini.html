@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Busan Reborn Chatbot</title>
+
+    <!-- Chatbot CSS -->
+    <link rel="stylesheet" href="gemini.css">
+
+</head>
+
+<body>
+
+    <!-- ===== CHATBOT CONTAINER ===== -->
+    <main>
+
+        <!-- Chatbot Heading -->
+        <h1>Busan Reborn Travel Companion</h1>
+
+        <p class="chat-subtitle">
+            Explore with your virtual travel guide.
+        </p>
+
+
+        <!-- ===== CHAT MESSAGES ===== -->
+        <div id="chat" role="log" aria-live="polite">
+
+        </div>
+
+
+        <!-- ===== CHAT INPUT ===== -->
+        <form id="form">
+
+            <input
+                type="text"
+                id="input"
+                placeholder="Ask something about our tour..."
+                autocomplete="off"
+                aria-label="Type your message"
+                required>
+
+            <button type="submit" id="send">
+                Send
+            </button>
+
+        </form>
+
+    </main>
+
+
+    <!-- Gemini JavaScript -->
+    <script src="gemini.js"></script>
+
+</body>
+
+</html>

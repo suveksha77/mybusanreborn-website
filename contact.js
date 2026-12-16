@@ -1,22 +1,18 @@
 
-/* =========================================
+/*
    BUSAN REBORN - CONTACT JAVASCRIPT
 
-   Feature: Contact Form Validation
-========================================= */
+
+ */
 
 
 // Step 1: Select the contact form
 
 const contactForm = document.getElementById("contactForm");
-
-
-// Step 2: Select the confirmation message area
-
 const formMessage = document.getElementById("formMessage");
 
 
-// Step 3: Run JavaScript when the form is submitted
+// : Run JavaScript when the form is submitted
 
 contactForm.addEventListener("submit", function(event) {
 

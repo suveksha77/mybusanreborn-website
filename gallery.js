@@ -10,9 +10,8 @@
 // Exclude the website logo
 
 const galleryImages = document.querySelectorAll(
-    ".gallery-page img:not(.brand-logo)"
+    ".gallery-page img:not(.brand-logo), .contact-page .busan-postcard"
 );
-
 
 // Step 2: Create the lightbox container
 
